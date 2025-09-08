@@ -1,25 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
 
-function App() {
+import React from "react";
+import Bai1 from "./components/Bai1";
+import Bai2 from "./components/Bai2";
+import Bai3 from "./components/Bai3";
+import Bai4 from "./components/Bai4";
+import Bai5 from "./components/Bai5";
+
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ padding: "20px" }}>
+      <h1>Bài thực hành 01 - ReactJS</h1>
+      <Bai1 />
+      <Bai2 />
+      <Bai3 />
+      <Bai4 />
+      <Bai5 />
     </div>
   );
 }
-
-export default App;
